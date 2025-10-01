@@ -1,0 +1,211 @@
+/* Navbar : */
+#N {top: 0;
+    width: 100%;                 
+    background-color: rgba(163, 218, 233, 0.67);
+    display: flex;               
+    justify-content: center;     
+    padding: 15px;}
+
+#N a {text-decoration: none;       
+      color: blue;
+      margin: 0 20px;              
+      font-weight: bold;
+      font-size: 18px;
+      padding: 8px 15px;}
+
+
+
+
+/* Section Home : */
+h2{text-align: center;
+   color: red;
+   margin-top: 40px;
+}
+   
+
+img {display: block;        
+     margin: 0 auto;        
+     width:300px;        
+     height: auto;          
+     border: 3px solid rgb(226, 53, 44);}
+
+
+
+/* Section About me : */
+#Ab{color: blueviolet;
+       margin-top: 40px;
+
+    margin-bottom: 10px;}
+
+p{color: rgb(0, 0, 0);
+   background-color: rgb(204, 177, 229);
+   text-align: left;
+   line-height: 1.8;
+   font-size: 18px;
+   margin-bottom: 10px;
+   margin-top: 5px;
+   padding: 10px;}
+
+
+
+/* Section Resum : */
+#R{color: rgb(7, 110, 15);
+   margin-top: 40px;
+   margin-bottom: 10px;}
+
+#T{background-color: rgb(138, 211, 153);}
+
+table{border-collapse: collapse;
+      text-align: center;
+      line-height: 30px;
+      width: 100%;
+      margin: 10px auto;  
+      font-size: 18px;}
+
+th, td{border: 2px solid rgb(255, 255, 255);
+    padding: 12px;}
+
+
+
+/* Section Contact me : */
+h3{color: rgb(218, 41, 147);
+   margin-top: 40px;
+   margin-bottom: 10px;
+   text-align: center;
+   font-weight: bold;
+   font-size: 30px;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+
+#C{background-color: rgb(236, 162, 211);
+   margin-bottom: 40px;
+   line-height: 30px;
+   width: 100%;}
+
+form{margin-bottom: 20px;
+     margin-left: 10px;
+     display: block;
+     font-weight: bold;}
+
+input, textarea {width: 95%;
+                 border: 2px solid rgb(0, 0, 0);
+                 background-color:  rgb(236, 162, 211);
+                 padding: 13px;
+                 margin-bottom: 15px; 
+                 border: 1px solid #ffffff;
+                 border-radius: 5px;
+                 font-size: 16px }
+                 
+iframe{display: block;        
+       margin: auto;      
+       margin-bottom: 30px;
+       margin-top: 10px;} 
+
+
+
+/* Footer */
+#F{background-color: rgb(245, 199, 49);
+   height: 100%;
+   margin-bottom: 30px;
+   margin-top: 20px;
+   padding: 15px;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
